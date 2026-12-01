@@ -200,7 +200,10 @@ body{
 }
 
 
+/* Seção de Destaque (3 Colunas Harmoniosas) */
 .highlight-grid{
-    
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2.4rem;
 }
 
