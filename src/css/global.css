@@ -161,3 +161,21 @@ body{
     height: 40rem;
 }
 
+
+
+/* CABEÇALHO DAS SEÇÕES */
+
+.section-header {
+    text-align: center;
+    max-width: 70rem;
+    margin: 0 auto 4rem auto;
+}
+
+
+.section-title {
+    font-family: var(--font-heading);
+    font-size: var(--fs-x1);
+    color: var(--color-text-main);
+    margin-bottom: 0.8rem;
+}
+
